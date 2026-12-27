@@ -1,0 +1,2 @@
+# fedora
+Personal computer configuration
